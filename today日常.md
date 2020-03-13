@@ -12,4 +12,4 @@
 
 ************[吾爱破解最新](https://www.52pojie.cn/forum.php?mod=guide&view=newthread)************
 
-************[backup安全圈信息](https://4huo.win)************
+************[backup安全圈信息](https://4hou.win)************
