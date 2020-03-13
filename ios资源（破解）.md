@@ -2,5 +2,5 @@
 
 [天籁简](https://tltds.cn)
 
-[Netskao&资源合集站](https://netskao.cn)
+[Netskao&资源合集站](https://netskao.net)
 
