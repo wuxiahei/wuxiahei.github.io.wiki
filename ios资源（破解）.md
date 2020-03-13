@@ -1,6 +1,6 @@
-[实用APP分享|NB团队](nbtd.vip)
+[实用APP分享|NB团队](https://nbtd.vip)
 
-[天籁简](tltds.cn)
+[天籁简](https://tltds.cn)
 
-[Netskao&资源合集站](netskao.cn)
+[Netskao&资源合集站](https://netskao.cn)
 
