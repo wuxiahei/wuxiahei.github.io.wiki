@@ -6,7 +6,8 @@
 
 ************[不死鸟资源](https://hao.su/hao/)************
 
-************[书签大全库](https://shimo.im/docs/8grG6yRtG3HTrRcy/read)************
+************[书签一](https://shimo.im/docs/8grG6yRtG3HTrRcy/read)************
+**********[书签二](http://sakura.ys168.com)**********
 
 ************[恩山资源](https://www.right.com.cn/forum/forum.php?mod=forumdisplay&fid=182&filter=author&orderby=dateline)************
 
