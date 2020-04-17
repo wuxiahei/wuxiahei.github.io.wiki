@@ -4,3 +4,4 @@
 
 [Netskao&资源合集站](https://netskao.net)
 
+[7天可用ipa安装](https://hao.su/3421/)
